@@ -129,7 +129,7 @@ Return ONLY valid JSON, no markdown.`;
     width: "100%",
     outline: "none",
     fontFamily: "Manrope, sans-serif",
-    fontSize: "0.875rem",
+    fontSize: "max(16px, 1rem)",
   };
 
   return (

@@ -106,7 +106,7 @@ Return ONLY the JSON array.`;
     width: "100%",
     outline: "none",
     fontFamily: "Manrope, sans-serif",
-    fontSize: "0.875rem",
+    fontSize: "max(16px, 1rem)",
   };
 
   if (mode === "study" && studyCards.length > 0) {
