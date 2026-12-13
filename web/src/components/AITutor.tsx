@@ -102,7 +102,7 @@ Answer the student's question based on these notes. Be clear, encouraging, and e
     width: "100%",
     outline: "none",
     fontFamily: "Manrope, sans-serif",
-    fontSize: "0.875rem",
+    fontSize: "max(16px, 1rem)",
   };
 
   return (
@@ -241,7 +241,7 @@ Answer the student's question based on these notes. Be clear, encouraging, and e
                 padding: "0.625rem 0.875rem",
                 outline: "none",
                 fontFamily: "Manrope, sans-serif",
-                fontSize: "0.875rem",
+                fontSize: "max(16px, 1rem)",
                 resize: "none",
               }}
             />
